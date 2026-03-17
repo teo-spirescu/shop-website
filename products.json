@@ -1,0 +1,53 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Crossandra",
+            "price": 20.99,
+            "image": "crossandra.webp",
+            "description": "Beautiful orange-flowered tropical plant, perfect for adding vibrant color to your indoor garden.",
+            "long_description":"The flowering period of the plant begins in spring and ends in autumn. To keep the plant looking beautiful at all times, it is advisable to regularly remove wilted flowers. The plant likes sunlight, but try not to place it in direct sun. The plant needs regular watering; make sure the soil does not dry out. In the winter months, the plant requires less water, and the soil can be drier. It is advisable to fertilize the Crossandra a few times a year. The plant grows up to approximately 100 cm in height."
+        },
+        {
+            "id": 2,
+            "name": "Curcuma",
+            "price": 28.99,
+            "image": "curcuma.webp",
+            "description": "Exotic ginger family plant with stunning pink flowers and large tropical leaves.",
+            "long_description":"The sunlight in the tropical forests of Southeast Asia is much brighter, which is why the Curcuma from the Netherlands prefers to be in a spot with plenty of sunlight. For example, a windowsill is an ideal place for the Curcuma. Keep a close eye on the plant during the summer months, as the leaves can get scorched. In this case, temporarily move the plant to a shadier spot. The plant can even be placed outside when the temperature is above 15°C! Curcuma likes moist potting soil, so don’t let it dry out. Ultimately, Curcuma can grow up to 150–200 cm tall! Additionally, Curcuma Al Siam Splash is non-toxic, making it ideal if you have pets."
+        },
+        {
+            "id": 3,
+            "name": "Caladium",
+            "price": 22.99,
+            "image": "caladium.webp",
+            "description": "Heart-shaped leaves with stunning patterns, perfect for adding drama to shaded areas.",
+            "long_description":"The Caladium prefers a temperature above 15 degrees Celsius. In summer, it can be placed outside, but it's important to keep it out of direct sunlight, as this can burn the plant. During summer, the plant needs watering once every two weeks. Make sure the soil stays moist. Are the leaves falling? Then the plant needs less water. In the spring and summer months, the plant requires monthly feeding to ensure it continues to grow well. Please note that Caladium is toxic."
+        },
+        {
+            "id": 4,
+            "name": "Calathea Fusion White",
+            "price": 24.99,
+            "image": "calathea fusion white.webp",
+            "description": "Prayer plant with striking white and green patterned leaves that move throughout the day.",
+            "long_description":"Calathea is a true shade-loving plant, so it's important that it doesn't receive too much light. When the plant gets too much light, the patterns on the leaves may fade. Due to its tropical origin, Calathea requires high humidity. You can give the plant a little lukewarm water 2–3 times a week; the potting soil should always be slightly moist. During the winter, you can reduce watering to once a week. To prevent root rot, it's important that no layer of water forms at the bottom of the pot. Therefore, always check the soil with your fingers before watering."
+        },
+        {
+            "id": 5,
+            "name": "Jatropha",
+            "price": 27.99,
+            "image": "jathopa wtvr.webp",
+            "description": "Drought-tolerant shrub with clusters of bright red flowers blooming year-round.",
+            "long_description":"This succulent plant requires little care; only during the summer months, when it blooms, does it need a bit more water. The plant prefers a bright spot, just avoid the intense afternoon sun. Let the potting soil dry out well between waterings. In winter, the plant requires almost no water, and the soil should be kept dry. Please note that the plant is toxic. Additionally, the leaves turn yellow in winter, and new leaves begin to form from February onward."
+        },
+        {
+            "id": 6,
+            "name": "Chinese Rose",
+            "price": 23.99,
+            "image": "trandafir chinezesc.webp",
+            "description": "Elegant flowering plant with delicate pink blooms, perfect for both indoor and outdoor gardens.",
+            "long_description":"To keep Hibiscus rosa-sinensis 'Adonis' healthy and blooming, place it in full sun for at least 6 hours a day. Water regularly and keep the soil moist, but not soggy. During the growing season, feed it with a balanced liquid fertilizer every two weeks to support flowering. Protect the plant from cold drafts and bring it indoors when temperatures drop below 10°C (50°F). Lightly prune in early spring to shape the plant and encourage new growth."
+        }
+       
+    ]
+} 

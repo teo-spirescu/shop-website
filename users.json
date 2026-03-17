@@ -1,0 +1,17 @@
+{
+    "users": {
+        "1": {
+            "id": 1,
+            "username": "test",
+            "email": "admin@example.com",
+            "password": "test123"
+        },
+        "2": {
+            "id": 2,
+            "username": "admin",
+            "email": "ad@example.com",
+            "password": "ad123"
+        }
+    },
+    "next_id": 3
+}
